@@ -33,12 +33,4 @@ public class AuthController : ControllerBase
 
         return Ok(new LoginResponse(token, user.Name, user.Email));
     }
-
-    [HttpGet("hash")]
-    [AllowAnonymous]
-    public IActionResult GetHash()
-    {
-        var hash = BCrypt.Net.BCrypt.HashPassword("Password@123");
-        return Ok(new { hash });
-    }
 }
