@@ -45,7 +45,7 @@ public class AppDbContext : DbContext
                   .OnDelete(DeleteBehavior.Restrict);
         });
 
-        modelBuilder.Entity<User>().HasData(
+        var dataBuilder = modelBuilder.Entity<User>().HasData(
             new User
             {
                 Id = 1,
