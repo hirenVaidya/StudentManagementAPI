@@ -59,9 +59,9 @@ namespace StudentManagementAPI.Migrations
                 columns: new[] { "id", "created_at", "email", "name", "password_hash", "updated_at" },
                 values: new object[,]
                 {
-                    { 1, new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified), "hirenvaidya82001@gmail.com", "Hiren Vaidya", "$2a$11$Hdqn1pKdvS3GBpr53cUVeuikKwBjVnTEYgNKc24HfH8MyTTOyHtk.", new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified) },
-                    { 2, new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc), "neha36@gamil.com", "Neha Vaidya", "$2a$11$Hdqn1pKdvS3GBpr53cUVeuikKwBjVnTEYgNKc24HfH8MyTTOyHtk.", new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc) },
-                    { 3, new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc), "harshvi@gmail.com", "Harshvi Sharma", "$2a$11$Hdqn1pKdvS3GBpr53cUVeuikKwBjVnTEYgNKc24HfH8MyTTOyHtk.", new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc) }
+                    { 1, new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified), "hirenvaidya82001@gmail.com", "Hiren Vaidya", "$2a$11$Hdqn1pKdvS3GBpr53cUVeuikKwBjVnTEYgNKc24HfH8MyTTOyHtk.", new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified) },
+                    { 2, new DateTime(2024, 5, 5, 0, 0, 0, 0, DateTimeKind.Utc), "neha36@gamil.com", "Neha Vaidya", "$2a$11$Hdqn1pKdvS3GBpr53cUVeuikKwBjVnTEYgNKc24HfH8MyTTOyHtk.", new DateTime(2024, 5, 5, 0, 0, 0, 0, DateTimeKind.Utc) },
+                    { 3, new DateTime(2024, 1, 5, 0, 0, 0, 0, DateTimeKind.Utc), "harshvi@gmail.com", "Harshvi Sharma", "$2a$11$Hdqn1pKdvS3GBpr53cUVeuikKwBjVnTEYgNKc24HfH8MyTTOyHtk.", new DateTime(2024, 1, 5, 0, 0, 0, 0, DateTimeKind.Utc) }
                 });
 
             migrationBuilder.CreateIndex(

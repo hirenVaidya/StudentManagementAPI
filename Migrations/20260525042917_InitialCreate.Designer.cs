@@ -12,7 +12,7 @@ using StudentManagementAPI.Data;
 namespace StudentManagementAPI.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20260524120759_InitialCreate")]
+    [Migration("20260525042917_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />
@@ -116,29 +116,29 @@ namespace StudentManagementAPI.Migrations
                         new
                         {
                             Id = 1,
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CreatedAt = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "hirenvaidya82001@gmail.com",
                             Name = "Hiren Vaidya",
                             PasswordHash = "$2a$11$Hdqn1pKdvS3GBpr53cUVeuikKwBjVnTEYgNKc24HfH8MyTTOyHtk.",
-                            UpdatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified)
+                            UpdatedAt = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified)
                         },
                         new
                         {
                             Id = 2,
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2024, 5, 5, 0, 0, 0, 0, DateTimeKind.Utc),
                             Email = "neha36@gamil.com",
                             Name = "Neha Vaidya",
                             PasswordHash = "$2a$11$Hdqn1pKdvS3GBpr53cUVeuikKwBjVnTEYgNKc24HfH8MyTTOyHtk.",
-                            UpdatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc)
+                            UpdatedAt = new DateTime(2024, 5, 5, 0, 0, 0, 0, DateTimeKind.Utc)
                         },
                         new
                         {
                             Id = 3,
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2024, 1, 5, 0, 0, 0, 0, DateTimeKind.Utc),
                             Email = "harshvi@gmail.com",
                             Name = "Harshvi Sharma",
                             PasswordHash = "$2a$11$Hdqn1pKdvS3GBpr53cUVeuikKwBjVnTEYgNKc24HfH8MyTTOyHtk.",
-                            UpdatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc)
+                            UpdatedAt = new DateTime(2024, 1, 5, 0, 0, 0, 0, DateTimeKind.Utc)
                         });
                 });
 

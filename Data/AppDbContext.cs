@@ -45,15 +45,15 @@ public class AppDbContext : DbContext
                   .OnDelete(DeleteBehavior.Restrict);
         });
 
-        var dataBuilder = modelBuilder.Entity<User>().HasData(
+        modelBuilder.Entity<User>().HasData(
             new User
             {
                 Id = 1,
                 Name = "Hiren Vaidya",
                 Email = "hirenvaidya82001@gmail.com",
                 PasswordHash = "$2a$11$Hdqn1pKdvS3GBpr53cUVeuikKwBjVnTEYgNKc24HfH8MyTTOyHtk.",
-                CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0),
-                UpdatedAt = new DateTime(2026, 1, 1, 0, 0, 0)
+                CreatedAt = new DateTime(2024, 1, 1, 0, 0, 0),
+                UpdatedAt = new DateTime(2024, 1, 1, 0, 0, 0)
             },
             new User
             {
@@ -61,8 +61,8 @@ public class AppDbContext : DbContext
                 Name = "Neha Vaidya",
                 Email = "neha36@gamil.com",
                 PasswordHash = "$2a$11$Hdqn1pKdvS3GBpr53cUVeuikKwBjVnTEYgNKc24HfH8MyTTOyHtk.",
-                CreatedAt = new DateTime(2026, 24, 5, 2026, 0, 0, DateTimeKind.Utc),
-                UpdatedAt = new DateTime(2026, 24, 5, 2026, 0, 0, DateTimeKind.Utc)
+                CreatedAt = new DateTime(2024, 5, 5, 0, 0, 0, DateTimeKind.Utc),
+                UpdatedAt = new DateTime(2024, 5, 5, 0, 0, 0, DateTimeKind.Utc)
             },
             new User
             {
@@ -70,8 +70,8 @@ public class AppDbContext : DbContext
                 Name = "Harshvi Sharma",
                 Email = "harshvi@gmail.com",
                 PasswordHash = "$2a$11$Hdqn1pKdvS3GBpr53cUVeuikKwBjVnTEYgNKc24HfH8MyTTOyHtk.",
-                CreatedAt = new DateTime(2026, 24, 5, 2026, 0, 0, DateTimeKind.Utc),
-                UpdatedAt = new DateTime(2026, 24, 5, 2026, 0, 0, DateTimeKind.Utc)
+                CreatedAt = new DateTime(2024, 1, 5, 0, 0, 0, DateTimeKind.Utc),
+                UpdatedAt = new DateTime(2024, 1, 5, 0, 0, 0, DateTimeKind.Utc)
             }
         );
     }
